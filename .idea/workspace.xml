@@ -4,15 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9bc51d3b-63ae-4b60-9026-0af68e0c8d66" name="변경" comment="2025 04 28 첫 예제">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Number_Matching_game.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/display_data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/로또번호예측.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/로또번호추첨.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/무작위숫자.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/사용자이름입력후인사말출력.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/Streamlit_study.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Streamlit_study.iml" afterDir="false" />
+    <list default="true" id="9bc51d3b-63ae-4b60-9026-0af68e0c8d66" name="변경" comment="2025 08 28">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -39,14 +31,13 @@
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
     "url": "https://github.com/nabilera1/Streamlit_study.git",
-    "accountId": "8a384be5-2a59-4005-a066-a0c3c1326d14"
+    "accountId": "4c33ef85-981c-4d0e-a402-d234c068ab32"
   }
 }]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
   <component name="ProjectId" id="2wMST36VBcIg1HSwGAhoXBmMKNn" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -56,6 +47,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/user/PycharmProjects/Streamlit_study",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -64,11 +56,16 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\user\PycharmProjects\Streamlit_study" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-PY-243.26053.29" />
-        <option value="bundled-python-sdk-b1dbf8ef85a6-4df51de95216-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.26053.29" />
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-PY-251.25410.159" />
+        <option value="bundled-python-sdk-e0ed3721d81e-36ea0e71a18c-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.25410.159" />
       </set>
     </attachedChunks>
   </component>
@@ -82,6 +79,7 @@
       <updated>1745849954206</updated>
       <workItem from="1745849955323" duration="5013000" />
       <workItem from="1745969156105" duration="8563000" />
+      <workItem from="1756336737295" duration="871000" />
     </task>
     <task id="LOCAL-00001" summary="2025 04 28 첫 예제">
       <option name="closed" value="true" />
@@ -91,7 +89,15 @@
       <option name="project" value="LOCAL" />
       <updated>1745850821558</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="2025 08 28">
+      <option name="closed" value="true" />
+      <created>1756336843839</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1756336843839</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -99,6 +105,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="2025 04 28 첫 예제" />
-    <option name="LAST_COMMIT_MESSAGE" value="2025 04 28 첫 예제" />
+    <MESSAGE value="2025 08 28" />
+    <option name="LAST_COMMIT_MESSAGE" value="2025 08 28" />
   </component>
 </project>
