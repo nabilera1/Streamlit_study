@@ -54,3 +54,7 @@ li{margin:10px 0}
 footer{margin:50px auto 0;border-top:1px solid var(--edge);padding:25px 0}
 @media(max-width:760px){header,.grid{grid-template-columns:1fr}nav{gap:12px;font-size:14px}.brand{font-size:18px}.preview{transform:none;padding:16px}.preview svg{max-height:105px}.card{gap:12px}.row{gap:12px}.num{padding:8px}article,details{padding:18px}ol{padding-left:22px}}
 @media(max-width:440px){.brand{width:100%}#theme{margin-left:auto}}
+
+#projects{margin-top:48px}
+.step{margin-top:28px}
+.step details{padding:14px 18px;background:var(--bg)}
