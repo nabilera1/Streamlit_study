@@ -1,10 +1,10 @@
 # Streamlit Lab
 
-파이썬으로 데이터 앱을 만드는 10차시 실습 과정입니다. 변수, 리스트, 조건문을 알고 있다면 1차시부터 시작하세요.
+기초 5차시에서 짧은 코드를 따라 쓰고 프로젝트 10차시에서 직접 앱을 완성합니다. 처음이라면 기초 01부터 시작하세요.
 
 **[강의 사이트 파일](docs/index.html)** · [프로젝트 소스](projects) · [Streamlit 공식 문서](https://docs.streamlit.io/)
 
-저장소의 Code → Download ZIP으로 내려받고 압축을 푼 뒤 `docs/index.html`을 브라우저에서 여세요. GitHub 파일 보기 화면에서는 소스가 표시됩니다. 각 차시에는 개념 설명, 제작 단계, 전체 소스, 완성 확인, 도전 과제와 해설 퀴즈 10문항이 있습니다. 전체 100문항입니다.
+저장소의 Code → Download ZIP으로 내려받고 압축을 푼 뒤 `docs/index.html`을 브라우저에서 여세요. GitHub 파일 보기 화면에서는 소스가 표시됩니다. 각 차시에는 개념 설명, 제작 단계, 전체 소스, 완성 확인, 도전 과제와 해설 퀴즈 10문항이 있습니다. 전체 150문항입니다.
 
 ## 실습 환경
 
@@ -17,10 +17,26 @@ python -m venv .venv
 # macOS / Linux에서는 위 활성화 명령 대신 아래 줄을 사용합니다.
 # source .venv/bin/activate
 python -m pip install -r projects/requirements.txt
-python -m streamlit run projects/01.py
+python -m streamlit run basics/01.py
 ```
 
 Windows에서 활성화 스크립트를 실행할 수 없다면 설치와 실행 명령의 python 대신 `.venv\Scripts\python.exe`를 사용하세요. 실행 중인 서버는 Ctrl+C로 종료합니다. 각 프로젝트는 가상 자료로 독립 실행되며 API 키가 필요하지 않습니다.
+
+## 1부 · 기초 5차시
+
+각 차시에서 새 practice.py 파일에 세 단계의 코드를 차례로 추가하고 실행 결과를 예측하세요. 완성 예제는 아래에서 확인할 수 있습니다.
+
+|차시|실습|배우는 내용|
+|---|---|---|
+|1|[첫 화면](basics/01.py)|import, title, write, caption|
+|2|[인사말](basics/02.py)|변수, text_input, 문자열|
+|3|[간식값](basics/03.py)|number_input, slider, metric|
+|4|[준비물](basics/04.py)|리스트, selectbox, 조건문, checkbox|
+|5|[신청 미리 보기](basics/05.py)|button, stop, container, 재실행|
+
+## 2부 · 프로젝트 10차시
+
+첫 프로젝트 실행 명령은 `python -m streamlit run projects/01.py`입니다.
 
 |차시|완성 프로젝트|핵심 주제|
 |---|---|---|
@@ -45,5 +61,5 @@ Windows에서 활성화 스크립트를 실행할 수 없다면 설치와 실행
 
 - GitHub Pages에서 정적 강의를 제공하려면 병합 후 Settings → Pages에서 배포 소스를 Deploy from a branch, 브랜치를 master, 폴더를 /docs로 선택합니다. 비공개 저장소는 요금제와 게시 권한을 확인하세요. 사이트의 공개 범위도 별도로 확인해야 합니다.
 - Pages는 파이썬 서버를 실행하지 않습니다. 앱을 온라인에서 공유하려면 [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud)에서 각 projects/NN.py를 진입 파일로 선택합니다. 실습용 의존성은 같은 폴더의 requirements.txt에 있습니다.
-- 프로젝트 변경 후 `python sync_examples.py`로 강의에 포함된 코드를 갱신하고 `python tests/check_apps.py`로 10개 앱을 검사하세요. 강의 및 문제는 docs/lessons.js에서 수정합니다. 문항 배열의 순서는 질문, 정답, 오답 두 개, 해설입니다. 화면에서 보기는 무작위로 섞입니다.
-- 기존 루트 예제와 STEAM 실험, 데이터베이스 코드는 보존했습니다. 새 과정의 설치 및 실행 검증 범위는 projects 폴더입니다.
+- 프로젝트 변경 후 `python sync_examples.py`로 강의에 포함된 코드를 갱신하고 `python tests/check_apps.py`로 15개 앱을 검사하세요. 강의 및 문제는 docs/basics.js와 docs/lessons.js에서 수정합니다. 문항 배열의 순서는 질문, 정답, 오답 두 개, 해설입니다. 화면에서 보기는 무작위로 섞입니다.
+- 기존 루트 예제와 STEAM 실험, 데이터베이스 코드는 보존했습니다. 새 과정의 설치 및 실행 검증 범위는 basics와 projects 폴더입니다.
