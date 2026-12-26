@@ -1,0 +1,16 @@
+.env
+.env.*
+.streamlit/secrets.toml
+
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
+
+.venv/
+venv/
+.studyenv/
+__pycache__/
+*.py[cod]
+.idea/
