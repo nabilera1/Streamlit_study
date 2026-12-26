@@ -1,9 +1,9 @@
 import streamlit as st
+import os
 import hashlib
 import secrets
 
 APP_TITLE = "🖥️ 학습용 회원가입/로그인 시스템 (Streamlit)"
-ADMIN_DEFAULT_SECRET = "admin123"  # 데모용 (실서비스에서는 환경변수/비밀보관소 사용)
 
 # -------------------- 상태 초기화 --------------------
 def init_state():
@@ -12,8 +12,6 @@ def init_state():
         st.session_state.users = {}
     if "max_attempts" not in st.session_state:
         st.session_state.max_attempts = 3
-    if "admin_secret" not in st.session_state:
-        st.session_state.admin_secret = ADMIN_DEFAULT_SECRET
     if "current_user" not in st.session_state:
         st.session_state.current_user = None
 
@@ -72,7 +70,10 @@ def reset_password(username: str, old_pw: str, new_pw: str) -> str:
     return "비밀번호가 초기화되었습니다. 다시 로그인하세요."
 
 def admin_unlock(username: str, admin_secret: str) -> str:
-    if admin_secret != st.session_state.admin_secret:
+    expected = os.environ.get("STREAMLIT_ADMIN_SECRET", "")
+    if not expected.strip():
+        return "관리자 비밀키가 설정되지 않아 잠금 해제를 사용할 수 없습니다."
+    if not secrets.compare_digest(admin_secret.encode(), expected.encode()):
         return "관리자 비밀키가 올바르지 않습니다."
     users = st.session_state.users
     if username not in users:
@@ -152,7 +153,6 @@ def page_admin():
     st.caption("⚙️ 설정 (학습용)")
     st.number_input("최대 로그인 시도 횟수", min_value=1, max_value=10,
                     value=st.session_state.max_attempts, key="max_attempts")
-    st.text_input("관리자 비밀키", value=st.session_state.admin_secret, key="admin_secret")
 
 def page_help():
     st.subheader("ℹ️ 사용법 & 수업 포인트")
